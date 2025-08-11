@@ -6,5 +6,7 @@ Maybe fill this out?
 
 * The best operating system is ______
 * The best text editor is ______
-* The best kind of phone is _______
-* The best superhero is ___________
+* The best operating system is FreeBSD
+* The best text editor is nvim
+* The best kind of phone is Nothing Phone
+* The best superhero is hard to say 
